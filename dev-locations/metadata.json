@@ -9,6 +9,9 @@
     "plugins": {
         "datasette-geojson": {
             "geojson_column": "geometry"
+        },
+        "datasette-block-robots": {
+            "literal": "User-agent: *\nDisallow: /locations\nAllow: /locations$\nAllow: /locations/current$\nAllow: /locations/archived$\n"
         }
     },
     "databases": {

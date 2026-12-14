@@ -10,6 +10,7 @@ This repository uses a Python script to import data from the City of Tampa's Arc
 - `sqlite3` (included with Python)
 - `geojson-to-sqlite` tool
 - `datasette-geojson` plugin
+- `datasette-block-robots` plugin: serves `/robots.txt` from `metadata.json`. Crawlers may index the table pages but not the filter, sort, row and export URLs, which never run out. Each `Disallow` must be longer than `/`, because Cloudflare prepends its own `Allow: /`.
 
 ## Installation
 
